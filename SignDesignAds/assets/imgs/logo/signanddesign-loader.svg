@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Sign &amp; Design</title>
+  <desc id="logoDesc">Sign &amp; Design Advertising Services LLC — Ads made easy and attractive.</desc>
+  <g font-family="Century Gothic, Trebuchet MS, Arial, sans-serif" font-weight="700">
+    <text x="12" y="154" font-size="145" letter-spacing="-5" fill="#16a9c7">Sign</text>
+    <text x="350" y="154" font-size="145" letter-spacing="-7" fill="#f0d43c">&amp;</text>
+    <text x="475" y="154" font-size="145" letter-spacing="-5" fill="#d41478">Design</text>
+  </g>
+  <text x="600" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="37" font-weight="700" letter-spacing="7" fill="#172334">ADVERTISING SERVICES LLC</text>
+  <text x="600" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="35" font-weight="700" letter-spacing="10" fill="#172334">ADS MADE EASY AND ATTRACTIVE</text>
+</svg>
